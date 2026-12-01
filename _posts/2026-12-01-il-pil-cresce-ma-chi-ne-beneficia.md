@@ -21,7 +21,7 @@ image: "/assets/images/covers/sc-inchiesta-democrazia-spagna-02-provvisoria.svg"
 image_alt: "Confronto economico Spagna e Italia."
 corrections: []
 reviewed: true
-editorial_status: "pubblicato"
+editorial_status: pubblicato
 date: "2026-12-01 21:00:00 +0100"
 sources:
   - author: "RTVE"
