@@ -83,7 +83,7 @@ try:
                     check(report["figureCount"] == 7, label + ": seven figures")
                     check(report["figureOverflow"] == 0, label + ": figure overflow")
                     check(report["sections"] == 5, label + ": five sections")
-                    check(report["sourceCount"] == 33, label + ": 33 bibliography entries")
+                    check(report["sourceCount"] == 35, label + ": 35 bibliography entries")
                     check(not report["invalidAnchors"], label + ": unresolved source anchors")
                     check(report["canonical"] == ORIGIN + path, label + ": canonical")
                     check(all(report["alternate"].get(k)==ORIGIN+v for k,v in ROUTES.items()),

@@ -1,23 +1,26 @@
 ---
 layout: post-es
 lang: es
-article_id: "SC-DOSSIER-03"
+article_id: "SC-GRANDI-INCHIESTE-01-D03"
 title: "¿Quién nos dio realmente nuestros derechos?"
 subtitle: "Del sufragio femenino al matrimonio igualitario, pasando por las pensiones, el trabajo y la sanidad pública."
 description: "Historia documentada de los derechos civiles y sociales en España, Italia y Europa: sufragio, pensiones, sanidad y matrimonio igualitario."
-date: 2026-12-01 20:00:00 +0100
+date: 2026-12-01 22:52:00 +0100
 last_modified_at: 2026-12-01
 rubrica: "Política y democracia"
 topic_id: democrazia-diritti
 formato: dossier
-editorial_status: bozza
-seo_noindex: true
+format: "Dossier de verificación"
+author: "Redacción S-COMODO"
+corrections: []
+reviewed: true
+editorial_status: pubblicato
 permalink: /es/quien-nos-dio-realmente-nuestros-derechos/
 cover_image: /assets/images/dossier-03-cover.webp
 cover_image_alt: "Una mujer mayor deposita una papeleta en una urna mientras una joven la observa."
 cover_image_caption: "Ilustración editorial generada mediante IA para S-COMODO; no es una fotografía documental."
 ai_assisted: true
-ai_disclosure: "Texto e ilustración elaborados con asistencia de IA, sujetos a revisión y aprobación editorial humana."
+ai_disclosure: "Investigación, redacción, revisión y traducción con asistencia de IA. Publicación autorizada por la dirección editorial. Portada generada con IA, no fotografía documental."
 reading_minutes: 10
 sources:
   - author: "Congreso de los Diputados"
@@ -31,7 +34,7 @@ sources:
     url: "https://www.bismarck-biografie.de/en/politik/bismarcks-sozialgesetzgebung-1881-1890"
   - author: "INPS"
     title: "Tre date fondamentali nella storia dell’istituto"
-    url: "https://www.inps.it/content/dam/inps-site/pdf/istituto/1397KEY-tre_date_fondamentali_nella_storia_istituto.pdf"
+    url: "https://www.inps.it/content/dam/inps-site/pdf/istituto/1402KEY-tre_date_fondamentali_nella_storia_istituto.pdf"
   - author: "Seguridad Social"
     title: "Aula de la Seguridad Social: historia"
     url: "https://www.seg-social.es/wps/portal/wss/internet/PortalEducativo/Profesores/Unidad1/PESS51/PESS52?changeLanguage=es"
@@ -119,6 +122,12 @@ sources:
   - author: "Normattiva"
     title: "Legge 20 maggio 2016, n. 76"
     url: "https://www.normattiva.it/eli/id/2016/05/21/16G00082/CONSOLIDATED/20240425"
+  - author: "Gazzetta Ufficiale"
+    title: "Legge 22 maggio 1978, n. 194"
+    url: "https://www.gazzettaufficiale.it/eli/id/1978/05/22/078U0194/sg"
+  - author: "Treccani"
+    title: "La lunga storia della 194"
+    url: "https://www.treccani.it/magazine/atlante/societa/La_lunga_storia_della_194.html"
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/dossier-03.css' | relative_url }}">
@@ -153,7 +162,7 @@ No borran el papel de las organizaciones obreras: muestran cómo sus reivindicac
 
 ### ¿Inventó Mussolini las pensiones? ¿Y Franco la previsión social española?
 
-No. En Italia la Caja nacional de 1898 preveía un seguro voluntario de invalidez y vejez; en 1919 se introdujo el seguro obligatorio. En España la ley de accidentes de trabajo data de 1900, el Instituto Nacional de Previsión de 1908 y el Retiro Obrero Obligatorio de 1919. Este último se dirigía a determinadas categorías de asalariados, no al conjunto de la población.
+No. En Italia la Caja nacional de 1898 preveía un seguro voluntario de invalidez y vejez; en 1919 se introdujo el seguro obligatorio para los trabajadores asalariados del sector privado (el personal público se regía por otra normativa). En España la ley de accidentes de trabajo data de 1900, el Instituto Nacional de Previsión de 1908 y el Retiro Obrero Obligatorio de 1919. Este último se dirigía a determinadas categorías de asalariados, no al conjunto de la población.
 
 Los regímenes fascista y franquista modificaron y ampliaron instituciones preexistentes. Pero percibir una pensión no equivale a poder hacer huelga, organizar libremente un sindicato o cuestionar al gobierno. Reconocer una reforma social no significa legitimar una dictadura. ([INPS](#fonte-4); [Seguridad Social](#fonte-5))
 
@@ -183,7 +192,7 @@ En Italia la ley de divorcio de 1970 se conoce como ley Fortuna-Baslini: Loris F
 
 En España el divorcio, introducido en 1932 durante la Segunda República y suprimido por el franquismo, fue restablecido por la Ley 30 de 7 de julio de 1981 bajo el gobierno centrista de UCD de Leopoldo Calvo-Sotelo, antes de la llegada de Felipe González. ([Cámara italiana](#fonte-13); [BOE](#fonte-14))
 
-En Italia las movilizaciones feministas, radicales y progresistas fueron también decisivas en la lucha por la interrupción voluntaria del embarazo, regulada en 1978. La mayoría favorable a una reforma no coincide necesariamente con la que sostiene al Ejecutivo.
+En Italia las movilizaciones feministas, radicales y progresistas fueron también decisivas en la lucha por la interrupción voluntaria del embarazo, regulada por la Ley 194 de 22 de mayo de 1978. ([Ley 194](#fonte-34); [reconstrucción histórica, Treccani](#fonte-35)). La mayoría favorable a una reforma no coincide necesariamente con la que sostiene al Ejecutivo.
 
 ### Una libertad que también vale para las minorías
 

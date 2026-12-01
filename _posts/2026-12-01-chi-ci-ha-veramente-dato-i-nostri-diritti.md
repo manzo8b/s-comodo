@@ -1,23 +1,26 @@
 ---
 layout: post
 lang: it
-article_id: "SC-DOSSIER-03"
+article_id: "SC-GRANDI-INCHIESTE-01-D03"
 title: "Chi ci ha veramente dato i nostri diritti?"
 subtitle: "Dal suffragio femminile al matrimonio egualitario, passando per le pensioni, il lavoro e la sanità pubblica."
 description: "Storia documentata dei diritti civili e sociali in Italia, Spagna ed Europa: suffragio, pensioni, sanità e matrimonio egualitario."
-date: 2026-12-01 20:00:00 +0100
+date: 2026-12-01 22:52:00 +0100
 last_modified_at: 2026-12-01
 rubrica: "Politica e democrazia"
 topic_id: democrazia-diritti
 formato: dossier
-editorial_status: bozza
-seo_noindex: true
+format: "Dossier di verifica"
+author: "Redazione S-COMODO"
+corrections: []
+reviewed: true
+editorial_status: pubblicato
 permalink: /chi-ci-ha-veramente-dato-i-nostri-diritti/
 cover_image: /assets/images/dossier-03-cover.webp
 cover_image_alt: "Una donna anziana inserisce una scheda nell’urna mentre una giovane osserva."
 cover_image_caption: "Immagine illustrativa generata mediante IA per S-COMODO; non è una fotografia documentale."
 ai_assisted: true
-ai_disclosure: "Testo e immagine elaborati con supporto IA, soggetti a revisione e approvazione editoriale umana."
+ai_disclosure: "Ricerca, scrittura e revisione assistite da IA. Pubblicazione autorizzata dalla direzione editoriale. Copertina generata con IA, non fotografia documentale."
 reading_minutes: 10
 sources:
   - author: "Congreso de los Diputados"
@@ -31,7 +34,7 @@ sources:
     url: "https://www.bismarck-biografie.de/en/politik/bismarcks-sozialgesetzgebung-1881-1890"
   - author: "INPS"
     title: "Tre date fondamentali nella storia dell’istituto"
-    url: "https://www.inps.it/content/dam/inps-site/pdf/istituto/1397KEY-tre_date_fondamentali_nella_storia_istituto.pdf"
+    url: "https://www.inps.it/content/dam/inps-site/pdf/istituto/1402KEY-tre_date_fondamentali_nella_storia_istituto.pdf"
   - author: "Seguridad Social"
     title: "Aula de la Seguridad Social: historia"
     url: "https://www.seg-social.es/wps/portal/wss/internet/PortalEducativo/Profesores/Unidad1/PESS51/PESS52?changeLanguage=es"
@@ -119,6 +122,12 @@ sources:
   - author: "Normattiva"
     title: "Legge 20 maggio 2016, n. 76"
     url: "https://www.normattiva.it/eli/id/2016/05/21/16G00082/CONSOLIDATED/20240425"
+  - author: "Gazzetta Ufficiale"
+    title: "Legge 22 maggio 1978, n. 194"
+    url: "https://www.gazzettaufficiale.it/eli/id/1978/05/22/078U0194/sg"
+  - author: "Treccani"
+    title: "La lunga storia della 194"
+    url: "https://www.treccani.it/magazine/atlante/societa/La_lunga_storia_della_194.html"
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/dossier-03.css' | relative_url }}">
@@ -153,7 +162,7 @@ Non cancellano il ruolo delle organizzazioni operaie: mostrano come le loro rive
 
 ### Mussolini ha inventato le pensioni? E Franco la previdenza spagnola?
 
-No. In Italia la Cassa nazionale del 1898 prevedeva un’assicurazione volontaria contro invalidità e vecchiaia; nel 1919 fu introdotta l’assicurazione obbligatoria. In Spagna la legge sugli infortuni risale al 1900, l’Instituto Nacional de Previsión al 1908 e il Retiro Obrero obbligatorio al 1919. Quest’ultimo riguardava determinate categorie di salariati, non l’intera popolazione.
+No. In Italia la Cassa nazionale del 1898 prevedeva un’assicurazione volontaria contro invalidità e vecchiaia; nel 1919 fu introdotta l’assicurazione obbligatoria per i lavoratori dipendenti privati (per i dipendenti pubblici valeva una disciplina diversa). In Spagna la legge sugli infortuni risale al 1900, l’Instituto Nacional de Previsión al 1908 e il Retiro Obrero obbligatorio al 1919. Quest’ultimo riguardava determinate categorie di salariati, non l’intera popolazione.
 
 I regimi fascista e franchista modificarono e ampliarono istituti preesistenti. Ma ricevere una pensione non equivale a poter scioperare, organizzare liberamente un sindacato o contestare il governo. Riconoscere una riforma sociale non significa legittimare una dittatura. ([INPS](#fonte-4); [Seguridad Social](#fonte-5))
 
@@ -183,7 +192,7 @@ In Italia la legge sul divorzio del 1970 è conosciuta come legge Fortuna-Baslin
 
 In Spagna il divorzio, introdotto nella Seconda Repubblica nel 1932 e cancellato dal franchismo, fu ripristinato dalla legge n. 30 del 7 luglio 1981 sotto il governo centrista UCD di Leopoldo Calvo-Sotelo, prima dell’arrivo di Felipe González. ([Camera](#fonte-13); [BOE](#fonte-14))
 
-In Italia anche le mobilitazioni femministe, radicali e progressiste furono determinanti nella battaglia sull’interruzione volontaria di gravidanza, disciplinata nel 1978. La maggioranza favorevole a una riforma non coincide necessariamente con quella che sostiene il governo.
+In Italia anche le mobilitazioni femministe, radicali e progressiste furono determinanti nella battaglia sull’interruzione volontaria di gravidanza, disciplinata dalla legge n. 194 del 22 maggio 1978. ([Legge 194](#fonte-34); [ricostruzione storica, Treccani](#fonte-35)). La maggioranza favorevole a una riforma non coincide necessariamente con quella che sostiene il governo.
 
 ### Una libertà che vale anche per le minoranze
 
