@@ -98,6 +98,27 @@ sources:
   - author: "Camera dei deputati"
     title: "Portale storico, riepilogo delle votazioni"
     url: "https://storia.camera.it/lavori/sedute/12-maggio-2016-bf-17-201605-0512-html-27"
+  - author: "Légifrance"
+    title: "Déclaration du 26 août 1789"
+    url: "https://www.legifrance.gouv.fr/Droit-francais/Constitution/Declaration-des-Droits-de-l-Homme-et-du-Citoyen-de-1789"
+  - author: "United Nations Treaty Collection"
+    title: "Definition of key terms: declarations"
+    url: "https://treaties.un.org/Pages/overview.aspx?path=overview%2Fdefinition%2Fpage1_en.xml"
+  - author: "Filcams CGIL"
+    title: "20 maggio 1970: lo Statuto dei lavoratori (ricostruzione sindacale)"
+    url: "https://www.filcams.cgil.it/article/42da26f4-7839-486b-ac28-3cc3b6917f84/20_maggio_70_e_legge_lo_statuto_dei_lavoratori"
+  - author: "BOE"
+    title: "Ley de 15 de julio de 1954"
+    url: "https://www.boe.es/buscar/doc.php?id=BOE-A-1954-10923"
+  - author: "BOE"
+    title: "Ley 16/1970, de 4 de agosto"
+    url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-1970-854"
+  - author: "Legislation.gov.uk"
+    title: "Marriage (Same Sex Couples) Act 2013"
+    url: "https://www.legislation.gov.uk/ukpga/2013/30/contents/enacted"
+  - author: "Normattiva"
+    title: "Legge 20 maggio 2016, n. 76"
+    url: "https://www.normattiva.it/eli/id/2016/05/21/16G00082/CONSOLIDATED/20240425"
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/dossier-03.css' | relative_url }}">
@@ -116,9 +137,9 @@ Non sono semplicemente una sostenitrice e un’avversaria dell’emancipazione: 
 
 **Siamo disposti a riconoscere un diritto anche quando il suo esercizio potrebbe favorire i nostri avversari politici?**
 
-La storia dei diritti precede gli schieramenti contemporanei. La Dichiarazione francese del 1789 fu una tappa fondamentale della libertà e dell’uguaglianza giuridica, ma il suo universalismo conviveva con profonde esclusioni, a partire dalle donne. Le battaglie successive furono anche lotte per estendere quei principi a chi ne era escluso.
+La storia dei diritti precede gli schieramenti contemporanei. La Dichiarazione francese del 1789 fu una tappa fondamentale della libertà e dell’uguaglianza giuridica, ma il suo universalismo conviveva con profonde esclusioni, a partire dalle donne. Le battaglie successive furono anche lotte per estendere quei principi a chi ne era escluso. ([Dichiarazione del 1789](#fonte-27))
 
-Nel 1948 l’Assemblea generale delle Nazioni Unite adottò la Dichiarazione universale dei diritti umani, frutto di contributi culturali e giuridici differenti. È una dichiarazione, non un trattato internazionale di per sé vincolante; ha però esercitato una grande influenza sul diritto internazionale e sulle costituzioni. ([ONU](#fonte-2))
+Nel 1948 l’Assemblea generale delle Nazioni Unite adottò la Dichiarazione universale dei diritti umani, frutto di contributi culturali e giuridici differenti. È una dichiarazione, non un trattato internazionale di per sé vincolante; ha però esercitato una grande influenza sul diritto internazionale e sulle costituzioni. ([ONU](#fonte-2); [UN Treaty Collection](#fonte-28))
 
 Un diritto può essere rivendicato per decenni prima che un governo lo riconosca. Può emergere da una sentenza, essere recepito da una Costituzione o garantito da una legge. Riconoscimento e attuazione sono due passaggi distinti.
 
@@ -140,7 +161,7 @@ I regimi fascista e franchista modificarono e ampliarono istituti preesistenti. 
 
 ### Lo Statuto dei lavoratori
 
-La legge n. 300 del 20 maggio 1970 fu il risultato di mobilitazioni sindacali, elaborazione giuridica e iniziativa politica. Tra i protagonisti figurano Giuseppe Di Vittorio, il ministro socialista Giacomo Brodolini, il giurista Gino Giugni e il ministro democristiano Carlo Donat-Cattin, che portò a conclusione l’iter dopo la morte di Brodolini. L’approvazione definitiva avvenne il 14 maggio. ([Camera](#fonte-6))
+La legge n. 300 del 20 maggio 1970 fu il risultato di mobilitazioni sindacali, elaborazione giuridica e iniziativa politica. Tra i protagonisti figurano Giuseppe Di Vittorio, il ministro socialista Giacomo Brodolini, il giurista Gino Giugni e il ministro democristiano Carlo Donat-Cattin, che portò a conclusione l’iter dopo la morte di Brodolini. L’approvazione definitiva avvenne il 14 maggio. ([Camera](#fonte-6); [ricostruzione sindacale](#fonte-29))
 
 ### La sanità pubblica
 
@@ -174,7 +195,7 @@ Il contributo dei movimenti LGBT+ e delle forze progressiste al riconoscimento d
 
 ### Dalla persecuzione alla libertà
 
-Nel 1954 il franchismo estese alle persone omosessuali la legislazione sui soggetti considerati socialmente pericolosi. La normativa del 1970 proseguì quella persecuzione. Durante la transizione democratica, sotto il governo centrista di Adolfo Suárez, la legge 77 del 26 dicembre 1978 eliminò le disposizioni specifiche relative agli atti omosessuali dalla normativa sulla pericolosità sociale. Fu pubblicata l’11 gennaio 1979. La fine della specifica disposizione repressiva non comportò la fine di ogni discriminazione. ([BOE](#fonte-17))
+Nel 1954 il franchismo estese alle persone omosessuali la legislazione sui soggetti considerati socialmente pericolosi. La normativa del 1970 proseguì quella persecuzione. Durante la transizione democratica, sotto il governo centrista di Adolfo Suárez, la legge 77 del 26 dicembre 1978 eliminò le disposizioni specifiche relative agli atti omosessuali dalla normativa sulla pericolosità sociale. Fu pubblicata l’11 gennaio 1979. La fine della specifica disposizione repressiva non comportò la fine di ogni discriminazione. ([legge 1954](#fonte-30); [legge 1970](#fonte-31); [legge 1978](#fonte-17))
 
 ### Spagna, 2005: matrimonio egualitario
 
@@ -184,15 +205,15 @@ Il Tribunal Constitucional lo respinse il 6 novembre 2012, durante il governo di
 
 ### Inghilterra e Galles, 2013
 
-Il governo del conservatore David Cameron, in coalizione con i liberaldemocratici, promosse il matrimonio egualitario. La seconda lettura alla Camera dei Comuni del 5 febbraio ottenne 400 sì e 175 no. Il progetto divise i conservatori e ricevette il sostegno di parlamentari laburisti e liberaldemocratici. L’assenso reale arrivò nel luglio 2013.
+Il governo del conservatore David Cameron, in coalizione con i liberaldemocratici, promosse il matrimonio egualitario. La seconda lettura alla Camera dei Comuni del 5 febbraio ottenne 400 sì e 175 no. Il progetto divise i conservatori e ricevette il sostegno di parlamentari laburisti e liberaldemocratici. L’assenso reale arrivò il 17 luglio 2013.
 
-Non fu una conquista esclusiva della destra né della sinistra: fu un’iniziativa governativa conservatrice-liberaldemocratica, sostenuta da una maggioranza trasversale e preceduta da battaglie civili. ([UK Parliament](#fonte-21))
+Non fu una conquista esclusiva della destra né della sinistra: fu un’iniziativa governativa conservatrice-liberaldemocratica, sostenuta da una maggioranza trasversale e preceduta da battaglie civili. ([UK Parliament](#fonte-21); [testo della legge](#fonte-32))
 
 ### Italia, 2016: le unioni civili e il ruolo delle Corti
 
 Il 21 luglio 2015 la Corte europea dei diritti dell’uomo, nella causa *Oliari e altri contro Italia*, accertò una violazione dell’articolo 8 della Convenzione per l’assenza di un adeguato riconoscimento delle coppie dello stesso sesso. La sentenza non imponeva l’introduzione del matrimonio egualitario.
 
-L’anno successivo, durante il governo Renzi, fu approvata la legge 76/2016, nata da una proposta della senatrice Monica Cirinnà e altri senatori. Le unioni civili non sono giuridicamente identiche al matrimonio. ([CEDU](#fonte-22); [Iter legislativo](#fonte-23))
+L’anno successivo, durante il governo Renzi, fu approvata la legge 76/2016, nata da una proposta della senatrice Monica Cirinnà e altri senatori. Le unioni civili non sono giuridicamente identiche al matrimonio. ([CEDU](#fonte-22); [Iter legislativo](#fonte-23); [legge 76/2016](#fonte-33))
 
 {% include dossier-03-data.html num=5 %}
 
