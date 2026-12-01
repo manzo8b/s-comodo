@@ -1,0 +1,68 @@
+name: Dossier 03 preview QA
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+jobs:
+  preview:
+    if: github.head_ref == 'editorial/dossier-03-release' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Prepare disposable release preview (not committed)
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          paths = [
+            Path('_posts/2026-12-01-chi-ci-ha-veramente-dato-i-nostri-diritti.md'),
+            Path('_posts/2026-12-01-quien-nos-dio-realmente-nuestros-derechos.md'),
+          ]
+          for p in paths:
+              t=p.read_text(encoding='utf-8')
+              t=re.sub(r'(?m)^editorial_status:.*$', 'editorial_status: pubblicato', t, count=1)
+              t=re.sub(r'(?m)^seo_noindex:.*\n', '', t, count=1)
+              if re.search(r'(?m)^reviewed:', t):
+                  t=re.sub(r'(?m)^reviewed:.*$', 'reviewed: true', t, count=1)
+              else:
+                  t=t.replace('editorial_status: pubblicato\n', 'editorial_status: pubblicato\nreviewed: true\n', 1)
+              p.write_text(t,encoding='utf-8')
+          PY
+      - name: Build preview
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build --trace --future
+      - name: Existing publication and SEO checks
+        run: |
+          python3 scripts/check_publication.py
+          python3 scripts/seo-contract.py
+          python3 scripts/check-taxonomy.py
+      - uses: actions/setup-python@v5
+        if: always()
+        with:
+          python-version: '3.12'
+      - name: Install Chromium test runner
+        if: always()
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Mobile and desktop QA
+        if: always()
+        run: python scripts/qa_dossier_03.py
+      - name: Preserve screenshots and report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dossier-03-qa
+          path: |
+            qa-dossier-03/*.png
+            qa-dossier-03/report.json
+          if-no-files-found: warn
+          retention-days: 7
