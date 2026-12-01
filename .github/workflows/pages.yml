@@ -56,3 +56,80 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+
+  verify-live:
+    name: Verify published release
+    runs-on: ubuntu-latest
+    needs: deploy
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify Dossier 03 public pages, cover and navigation
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from html.parser import HTMLParser
+          from hashlib import sha256
+          import time
+          import os
+          base = 'https://manzo8b.github.io/s-comodo'
+          routes = {'it':'/chi-ci-ha-veramente-dato-i-nostri-diritti/', 'es':'/es/quien-nos-dio-realmente-nuestros-derechos/'}
+          cover = Path('assets/images/dossier-03-cover.webp')
+          if not cover.is_file():
+              print('Dossier 03 cover not present in this revision; skipping its release-specific test.')
+              raise SystemExit(0)
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.lang = ''
+                  self.canonical = ''
+                  self.alternates = {}
+                  self.hrefs = set()
+                  self.ogimage = ''
+                  self.robots = ''
+                  self.figures = 0
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == 'html': self.lang = a.get('lang', '')
+                  if tag == 'link' and a.get('rel') == 'canonical': self.canonical = a.get('href', '')
+                  if tag == 'link' and a.get('hreflang'): self.alternates[a['hreflang']] = a.get('href','')
+                  if tag == 'a' and a.get('href'): self.hrefs.add(a['href'])
+                  if tag == 'meta' and a.get('property') == 'og:image': self.ogimage = a.get('content','')
+                  if tag == 'meta' and a.get('name') == 'robots': self.robots = a.get('content','')
+                  if tag == 'figure' and 'd03-figure' in a.get('class','').split(): self.figures += 1
+          def get(path):
+              req = Request(base + path + '?release=' + os.environ.get('GITHUB_SHA',''), headers={'User-Agent':'S-COMODO-Release-Verification/1.0','Cache-Control':'no-cache'})
+              with urlopen(req, timeout=15) as response:
+                  assert response.status == 200, (path, response.status)
+                  return response.read()
+          def parsed(path):
+              doc = Page()
+              doc.feed(get(path).decode('utf-8'))
+              return doc
+          def verify():
+              for lang, route in routes.items():
+                  page = parsed(route)
+                  assert page.lang == lang and page.canonical == base+route, (lang, 'canonical/language')
+                  assert 'noindex' not in page.robots.lower(), (lang,'unexpected noindex')
+                  assert page.figures == 7, (lang, 'figure count', page.figures)
+                  assert page.alternates.get('it') == base+routes['it'] and page.alternates.get('es') == base+routes['es'], (lang,'hreflang')
+                  assert page.ogimage == base+'/assets/images/dossier-03-cover.webp', (lang,'og:image')
+                  for landing in (('/','/archivio/') if lang=='it' else ('/es/','/es/archivo/')):
+                      doc = parsed(landing)
+                      assert '/s-comodo'+route in doc.hrefs or base+route in doc.hrefs, (lang,'missing link',landing)
+                  print('LIVE PASS',base+route)
+              actual = get('/assets/images/dossier-03-cover.webp')
+              assert sha256(actual).digest() == sha256(cover.read_bytes()).digest(), 'live cover checksum mismatch'
+              sitemap = get('/sitemap.xml').decode('utf-8')
+              assert all(base+route in sitemap for route in routes.values()), 'missing sitemap routes'
+              print('LIVE PASS cover SHA256',sha256(actual).hexdigest())
+              print('LIVE PASS home, archive, canonical, hreflang, sitemap and seven figures per edition')
+          for attempt in range(6):
+              try:
+                  verify()
+                  break
+              except Exception as exc:
+                  if attempt == 5: raise
+                  print('Public CDN verification retry',attempt+1,repr(exc),flush=True)
+                  time.sleep(10)
+          PY
