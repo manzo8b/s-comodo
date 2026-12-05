@@ -18,7 +18,7 @@ with sync_playwright() as p:
             assert page.locator('a[href="mailto:marcelo2020.it@gmail.com"]').count() >= 1, route
             assert page.locator(".manzo-footer-credit img").count() == 1, "Brand-footer image missing"
             color = page.locator(".site-masthead").evaluate("(e)=>getComputedStyle(e).borderBottomColor")
-            assert color == "rgb(23, 28, 32)", (route, color)  # Reading Edition overrides older teal skin
+            assert color == "rgb(17, 17, 17)", (route, color)  # Current approved masthead rule
         page.goto(BASE + "/", wait_until="domcontentloaded")
         assert page.locator(".front-lead").count() == 1, "Homepage lead story missing"
         cards = page.locator(".front-secondary")
