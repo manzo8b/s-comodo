@@ -4,6 +4,16 @@ from playwright.sync_api import sync_playwright
 
 BASE = "http://127.0.0.1:8765/s-comodo"
 PAGES = ["/", "/es/", "/en/", "/archivio/", "/temi/", "/es/archivo/", "/en/archive/"]
+
+def contrast(foreground, background):
+    import re
+    def luminance(rgb):
+        channels = [int(x) / 255 for x in re.findall(r"\d+", rgb)[:3]]
+        linear = [x / 12.92 if x <= .04045 else ((x + .055) / 1.055) ** 2.4 for x in channels]
+        return sum(x * y for x, y in zip(linear, [.2126, .7152, .0722]))
+    first, second = sorted([luminance(foreground), luminance(background)])
+    return (second + .05) / (first + .05)
+
 with sync_playwright() as p:
     browser = p.chromium.launch(headless=True, args=["--no-sandbox"])
     try:
@@ -59,14 +69,18 @@ with sync_playwright() as p:
         assert not mobile.evaluate("document.documentElement.scrollWidth>window.innerWidth+2"), "Horizontal overflow SC020"
         # SC020 readability and MANZO footer contrast, desktop and mobile.
         toc_link = page.locator(".sc020 .sc020-toc a").first
-        assert toc_link.evaluate("(e)=>getComputedStyle(e).color") == "rgb(8, 8, 8)", "SC020 contents link not black"
+        toc_color = toc_link.evaluate("(e)=>getComputedStyle(e).color")
+        toc_background = page.locator(".sc020 .sc020-toc").evaluate("(e)=>getComputedStyle(e).backgroundColor")
+        assert contrast(toc_color, toc_background) >= 7, ("SC020 contents contrast", toc_color, toc_background)
         assert page.locator(".sc020 .sc020-toc").evaluate("(e)=>parseFloat(getComputedStyle(e).paddingLeft)") >= 22, "Contents padding too small"
         assert page.locator(".sc020 .sc020-flow > div").first.evaluate("(e)=>parseFloat(getComputedStyle(e).paddingLeft)") >= 18, "Mechanism card too tight"
         assert page.locator(".sc020 figure.sc020-figure").evaluate("(e)=>parseFloat(getComputedStyle(e).paddingLeft)") >= 22, "Illustration panel padding overridden"
         assert page.locator(".sc020 figure.sc020-chart").evaluate("(e)=>parseFloat(getComputedStyle(e).paddingLeft)") >= 22, "Chart panel padding overridden"
         index = page.locator(".reading-index")
         if index.locator("a").count():
-            assert index.locator("a").first.evaluate("(e)=>getComputedStyle(e).color") == "rgb(8, 8, 8)", "Sidebar index is too faint"
+            index_color = index.locator("a").first.evaluate("(e)=>getComputedStyle(e).color")
+            index_background = index.evaluate("(e)=>getComputedStyle(e).backgroundColor")
+            assert contrast(index_color, index_background) >= 7, ("Sidebar index contrast", index_color, index_background)
         manzo = page.locator(".manzo-footer-credit")
         assert manzo.locator("span").evaluate("(e)=>getComputedStyle(e).color") == "rgb(16, 16, 16)", "MANZO footer text lacks contrast"
         assert manzo.locator("img").evaluate("(e)=>getComputedStyle(e).filter") == "none", "MANZO logo wrongly inverted"

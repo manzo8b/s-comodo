@@ -325,6 +325,10 @@ body.sc-newspaper {background:#fff;color:#111;font-family:var(--sc-body);overflo
 .sc-newspaper .skip-link:focus{position:fixed;top:8px;left:8px;z-index:1000;color:#111;background:#fff;border:2px solid #a51224;max-width:calc(100% - 16px)}
 .sc-newspaper :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #a51224;outline-offset:3px}
 .sc-newspaper .reading-index a:focus-visible{outline-color:#fff;outline-offset:-3px}
+
+/* SC020's article styles must retain contrast on the newspaper's dark index. */
+.sc-newspaper .article:has(.sc020) .reading-index a,
+.sc-newspaper .article:has(.sc020) .reading-index summary{color:#fff!important}
 .sc-newspaper .article-body .reading-table{max-width:100%;min-width:0;overflow-x:auto}
 .sc-newspaper .article-body .reading-table table{display:table!important;width:max-content;min-width:100%;max-width:none!important;overflow:visible!important}
 .sc-newspaper .article-body .reading-table:focus-visible{outline-offset:2px}
