@@ -20,11 +20,11 @@ with sync_playwright() as p:
             color = page.locator(".site-masthead").evaluate("(e)=>getComputedStyle(e).borderBottomColor")
             assert color == "rgb(17, 17, 17)", (route, color)  # Current approved masthead rule
         page.goto(BASE + "/", wait_until="domcontentloaded")
-        assert page.locator(".front-lead").count() == 1, "Homepage lead story missing"
-        cards = page.locator(".front-secondary")
+        assert page.locator(".nsp-hero").count() == 1, "Homepage lead story missing"
+        cards = page.locator(".nsp-card")
         assert cards.count() >= 3, "Homepage secondary stories missing"
-        assert page.locator(".front-lead h1 a").is_visible(), "Lead story link missing"
-        assert page.locator(".front-secondary h2 a").count() >= 3, "Secondary links missing"
+        assert page.locator(".nsp-hero h1 a").is_visible(), "Lead story link missing"
+        assert page.locator(".nsp-card h3 a").count() >= 3, "Secondary links missing"
         link = page.locator(".site-navigation .site-links a").first
         assert link.is_visible()
         assert page.locator("link[href*='editorial-colors.css']").count() == 1
