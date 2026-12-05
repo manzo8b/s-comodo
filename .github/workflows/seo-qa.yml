@@ -46,7 +46,7 @@ jobs:
           urls=[x.text for x in root.findall('sm:url/sm:loc',ns)]
           assert len(urls)>12, f'Unexpected sitemap size: {len(urls)}'
           assert len(urls)==len(set(urls)), 'Duplicate sitemap entries'
-          assert all(u.startswith('https://manzo8b.github.io/s-comodo/') for u in urls)
+          assert all(u.startswith('https://marcelojfc.github.io/s-comodo/') for u in urls)
           assert not any('/404' in u or 'sitemap.xml' in u for u in urls)
           home=Path('_site/index.html').read_text()
           assert '<link rel="canonical"' in home

@@ -26,10 +26,10 @@ jobs:
       - name: Validate public SEO output
         run: |
           test -s _site/sitemap.xml
-          grep -Fq 'https://manzo8b.github.io/s-comodo/' _site/sitemap.xml
+          grep -Fq 'https://marcelojfc.github.io/s-comodo/' _site/sitemap.xml
           grep -Fq 'rel="canonical"' _site/index.html
           grep -Fq 'noindex,follow' _site/404.html
-          if grep -Fq '<loc>https://manzo8b.github.io/s-comodo/404.html</loc>' _site/sitemap.xml; then
+          if grep -Fq '<loc>https://marcelojfc.github.io/s-comodo/404.html</loc>' _site/sitemap.xml; then
             echo "::error::404 in sitemap"
             exit 1
           fi
@@ -72,7 +72,7 @@ jobs:
           from hashlib import sha256
           import time
           import os
-          base = 'https://manzo8b.github.io/s-comodo'
+          base = 'https://marcelojfc.github.io/s-comodo'
           routes = {'it':'/chi-ci-ha-veramente-dato-i-nostri-diritti/', 'es':'/es/quien-nos-dio-realmente-nuestros-derechos/'}
           cover = Path('assets/images/dossier-03-cover.webp')
           if not cover.is_file():

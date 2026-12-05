@@ -8,7 +8,7 @@ from collections import Counter
 import xml.etree.ElementTree as ET
 
 ROOT=Path("_site")
-ORIGIN="https://manzo8b.github.io/s-comodo/"
+ORIGIN="https://marcelojfc.github.io/s-comodo/"
 NS={"s":"http://www.sitemaps.org/schemas/sitemap/0.9"}
 class Document(HTMLParser):
     def __init__(self):
